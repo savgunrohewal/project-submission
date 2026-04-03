@@ -1,0 +1,19 @@
+{
+  "name": "user-auth-indexing",
+  "version": "1.0.0",
+  "description": "MongoDB indexing assignment",
+  "main": "server/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
